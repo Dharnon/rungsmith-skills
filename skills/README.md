@@ -20,6 +20,8 @@ Add `-g` for all projects. `npx skills update` checks installed skills for updat
 - [rungsmith-perspective-engineering](rungsmith-perspective-engineering/SKILL.md): **build or review real native views**, view parameters, bindings, instance identity, operator states and import/runtime evidence; works without a catalog component.
 - [rungsmith-ask-rungsmith](rungsmith-ask-rungsmith/SKILL.md): route an unclear UI symptom or broad request to the narrowest workflow.
 
+- [rungsmith-google-design](rungsmith-google-design/SKILL.md): use the curated Google design references to extract design tokens, prototype polished responsive UI, audit accessibility, and translate to Perspective without confusing web previews with native proof.
+
 The engineering skill contains [four reproducible fixture recipes](rungsmith-perspective-engineering/RECIPES.md) and [nine evaluation prompts](rungsmith-perspective-engineering/EVALS.md). These are instructional acceptance tests, not a claim of tested imports. Run the same fixtures against an authorized development Gateway before marking them native-verified.
 
 ## Readiness

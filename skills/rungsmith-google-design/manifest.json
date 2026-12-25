@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "collection": "Google design references",
+  "source_post": "https://x.com/iskunzhenbai/status/2136215086830321826",
+  "sources": [
+    {
+      "repository": "google-gemini/demolab",
+      "commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+      "path": "LICENSE",
+      "blob_sha": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+      "local_path": "references/upstream/google-gemini--demolab/LICENSE",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-gemini/demolab",
+      "commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+      "path": "skills/gemini-frontend-design/SKILL.md",
+      "blob_sha": "a9dbdc92e08e7ba7dfba3f5cc00b077bf662e357",
+      "local_path": "references/upstream/google-gemini--demolab/skills/gemini-frontend-design/SKILL.source.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "LICENSE",
+      "blob_sha": "15e431c225cf463f87a61f4e2a76dfb09e2bf849",
+      "local_path": "references/upstream/google-labs-code--design.md/LICENSE",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "docs/spec.md",
+      "blob_sha": "fd9ba1d140a789f1e82230b286e4b539cc2ce679",
+      "local_path": "references/upstream/google-labs-code--design.md/docs/spec.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "examples/atmospheric-glass/DESIGN.md",
+      "blob_sha": "214887cb81d348aad134eb0dd5b865cc19f11163",
+      "local_path": "references/upstream/google-labs-code--design.md/examples/atmospheric-glass/DESIGN.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "examples/atmospheric-glass/design_tokens.json",
+      "blob_sha": "5f12574986d87b49a4c19fbde59c4ec3f7a1f9cc",
+      "local_path": "references/upstream/google-labs-code--design.md/examples/atmospheric-glass/design_tokens.json",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "examples/atmospheric-glass/tailwind.config.js",
+      "blob_sha": "c5cabc2b341ca9bbd89587621ad70b988fc1fe37",
+      "local_path": "references/upstream/google-labs-code--design.md/examples/atmospheric-glass/tailwind.config.js.txt",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/design.md",
+      "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+      "path": "examples/atmospheric-glass/README.md",
+      "blob_sha": "ce228cb33deeca4127af4fd9c9a350ee12d1ee86",
+      "local_path": "references/upstream/google-labs-code--design.md/examples/atmospheric-glass/README.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "LICENSE",
+      "blob_sha": "b31ddffd7a087dcdf4d780019f9b6b8c6db7f7b1",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/LICENSE",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "blob_sha": "bce30aee446e314a43dbd8393dbfe2120fd57076",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.source.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md",
+      "blob_sha": "67be49fffe0466c9c910b2da27425dd7bd21e4bc",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/references/angular.md",
+      "blob_sha": "d5e0b65d045c0a2340779dd8e3a9ab4c8b6df1d0",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/references/angular.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/references/plain-css.md",
+      "blob_sha": "6bea95b0e2b89d2696eff497b77d74c3c8838441",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/references/plain-css.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/references/react-tailwind.md",
+      "blob_sha": "ff64661d4f022886293c4d9478ff7809ef2c2143",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/references/react-tailwind.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/references/svelte.md",
+      "blob_sha": "898b624675d76014babe53e73eb5755be386204a",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/references/svelte.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-design/skills/extract-design-md/references/vue.md",
+      "blob_sha": "14122883e6040c341301d16a2590ac3a205edec6",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-design/skills/extract-design-md/references/vue.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+      "blob_sha": "04aec68becde63e5c1ea14a36c2a9ed51cedc056",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-utilities/skills/enhance-prompt/SKILL.source.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "path": "plugins/stitch-utilities/skills/enhance-prompt/references/KEYWORDS.md",
+      "blob_sha": "7bb06ed97c76b847e66658419759fbddb7137184",
+      "local_path": "references/upstream/google-labs-code--stitch-skills/plugins/stitch-utilities/skills/enhance-prompt/references/KEYWORDS.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "LICENSE",
+      "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/LICENSE",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/SKILL.md",
+      "blob_sha": "17be89da28ec66494b5b1653ef9cd2b0b7d661f5",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/SKILL.source.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+      "blob_sha": "00cb44a2b73a9f808a97e60abfff858cd82543d8",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/accessibility/accessibility.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+      "blob_sha": "725b6cfb216108d95bb742b417d57b5d2662ca47",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/css/css-layout.md",
+      "blob_sha": "b85ad03bcf16321e932c2f1988129aa24efd4fc8",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/css/css-layout.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+      "blob_sha": "2d434606b45ff6e098b917ca777bcf2967fa3f6a",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+      "blob_sha": "6c1191497980072340995cffbd61ee0231444c5b",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/css/responsive-design.md",
+      "blob_sha": "201139cc40609b700871e99b5611dd7a3f7ca56d",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/css/responsive-design.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+      "blob_sha": "5085d5554327e241bdb9029d68c8dc0b4049ed33",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/css/size-aware-styling.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+      "blob_sha": "94c518c2a758548005733210dc892c9d05c12af6",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+      "blob_sha": "61fc1cf57470beb550b96226223c859d3ea3b237",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+      "blob_sha": "b76a9351e2415ecd49efe04ab0b741f40caf34d0",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+      "blob_sha": "bae644c412350ebd01d24de6ac98bd6857b8ddc5",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+      "blob_sha": "3611fc21a4d8723b47739ec9f18b89e604ad5b9f",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+      "blob_sha": "281acc653aa4fc0170460f303dac232341d3db43",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-components/dialog.md",
+      "blob_sha": "b23c8941c64ff0643f43d52cc40f6bc9ed418a19",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-components/dialog.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+      "blob_sha": "f7947e3b9dfcf5172d2ee822d466e4449bd3fbdd",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+      "blob_sha": "77173f4628937dfc6bd4d933f42500d8ef381440",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "GoogleChrome/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "path": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+      "blob_sha": "4a8c54894ddd13d62182f777048c91f43b9e3023",
+      "local_path": "references/upstream/googlechrome--modern-web-guidance/skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "commit": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
+      "path": "LICENSE",
+      "blob_sha": "54656c4bc3946ccb47d8eabf670a75ae9513ee79",
+      "local_path": "references/upstream/chromedevtools--chrome-devtools-mcp/LICENSE",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "commit": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
+      "path": "skills/a11y-debugging/SKILL.md",
+      "blob_sha": "d6b2413b7aa090c8a5c605982456811767a3c622",
+      "local_path": "references/upstream/chromedevtools--chrome-devtools-mcp/skills/a11y-debugging/SKILL.source.md",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "commit": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
+      "path": "skills/a11y-debugging/references/a11y-snippets.md",
+      "blob_sha": "87fbf0cd12d28c035dcbee7e004224ca1d82ebfa",
+      "local_path": "references/upstream/chromedevtools--chrome-devtools-mcp/skills/a11y-debugging/references/a11y-snippets.md",
+      "license": "BSD-3-Clause"
+    }
+  ]
+}
